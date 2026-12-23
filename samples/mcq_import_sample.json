@@ -1,0 +1,28 @@
+[
+  {
+    "external_code": "Q101",
+    "question_text": "Which article of the Indian Constitution guarantees Right to Equality?",
+    "options": [
+      {"text": "Article 12", "is_correct": false},
+      {"text": "Article 14", "is_correct": true},
+      {"text": "Article 21", "is_correct": false},
+      {"text": "Article 32", "is_correct": false}
+    ],
+    "explanation": "Article 14 guarantees equality before law and equal protection of laws.",
+    "difficulty": "medium",
+    "topic": "Indian Polity"
+  },
+  {
+    "external_code": "Q102",
+    "question_text": "निम्नलिखित में से कौन सा ग्रह सूर्य के सबसे निकट है?",
+    "options": [
+      {"text": "बुध (Mercury)", "is_correct": true},
+      {"text": "शुक्र (Venus)", "is_correct": false},
+      {"text": "पृथ्वी (Earth)", "is_correct": false},
+      {"text": "मंगल (Mars)", "is_correct": false}
+    ],
+    "explanation": "बुध सौरमंडल का सूर्य के सबसे निकटतम ग्रह है।",
+    "difficulty": "easy",
+    "topic": "Geography"
+  }
+]
